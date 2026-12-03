@@ -41,7 +41,7 @@ Correct guesses reveal the letters, while incorrect guesses reduce the remaining
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/akhilesh-kp/hang-man-game.git
 ```
 
 ### Step 2: Navigate to the Project Folder
